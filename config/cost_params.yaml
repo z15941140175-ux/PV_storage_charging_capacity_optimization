@@ -1,0 +1,13 @@
+# 第一版采用工程全成本口径：
+# - 光伏总投资约 240 万元 / 250 kW = 9600 元/kW
+# - 储能总投资约 250 万元，按 2200 kWh 和 1200 kW 拆分为近似能量/功率成本
+# - 充电桩新增成本本轮未获得真实调研成本，暂保留原 baseline 假设
+charger_capex_per_unit: 25000.0
+pv_capex_per_kw: 9600.0
+battery_capex_per_kwh: 1000.0
+battery_capex_per_kw: 250.0
+grid_expansion_cost_per_kw: 900.0
+operation_maintenance_cost: 1200.0
+discount_rate: 0.08
+project_lifetime_year: 15
+cost_basis_note: engineering_full_cost_for_pv_storage

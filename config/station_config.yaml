@@ -1,0 +1,51 @@
+station_id: ningbo_railway_station_supercharging_station
+
+# 口径说明：
+# - gun_num 表示充电枪口数，不等同于充电终端数或整流柜/系统数。
+# - charging_terminal_num 表示可独立面向车辆的充电终端数量。
+# - rectifier_system_num 表示分体式超充整流柜/系统数量。
+# - transformer_capacity_kw 表示站点可用供电总容量，本轮按调研口径取 4400 kW。
+# - total_charger_power_kw 表示站内充电设备铭牌服务能力的合计估算值，
+#   用于峰值负荷率和充电服务能力判断，不代表供电容量。
+
+power_supply_capacity_kw: 4400.0
+transformer_capacity_kw: 4400.0
+split_supercharge_transformer_kva: 2500.0
+
+rectifier_system_num: 3
+split_supercharge_system_num: 3
+split_supercharge_gun_num: 36
+split_supercharge_terminal_num: 18
+split_supercharge_group_power_kw: 1850.0
+
+integrated_charger_terminal_num: 15
+integrated_gun_num: 30
+integrated_single_gun_max_power_kw: 120.0
+
+v2g_charger_num: 2
+v2g_gun_num: 2
+
+existing_charger_num: 68
+charging_terminal_num: 35
+charger_power_kw: 120.0
+gun_num: 68
+total_charger_power_kw: 9150.0
+
+existing_pv_capacity_kw: 250.0
+pv_ac_max_output_kw: 230.0
+pv_total_investment_yuan: 2400000.0
+
+battery_group_num: 10
+battery_group_power_kw: 120.0
+battery_group_capacity_kwh: 220.0
+existing_battery_capacity_kwh: 2200.0
+existing_battery_power_kw: 1200.0
+battery_total_investment_yuan: 2500000.0
+battery_soc_min: 0.10
+battery_soc_max: 0.90
+battery_eta_charge: 0.95
+battery_eta_discharge: 0.95
+
+pv_storage_total_investment_yuan: 4950000.0
+pv_storage_equipment_only_estimate_yuan: 2000000.0
+cost_basis_note: first_stage_uses_engineering_full_cost

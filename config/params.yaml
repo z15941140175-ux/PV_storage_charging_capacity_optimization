@@ -1,0 +1,48 @@
+time:
+  steps_per_day: 96
+  delta_t_hours: 0.25
+  days_per_year: 365
+
+economics:
+  discount_rate: 0.08
+  project_lifetime_years: 15
+  pv_lifetime_years: 20
+  battery_lifetime_years: 10
+  charger_lifetime_years: 10
+  pv_cost_per_kw: 3500.0
+  battery_energy_cost_per_kwh: 1200.0
+  battery_power_cost_per_kw: 500.0
+  charger_cost_per_unit: 25000.0
+  fixed_om_fraction: 0.02
+  unmet_load_penalty_per_kwh: 100.0
+  curtailment_penalty_per_kwh: 0.02
+
+pv:
+  capacity_min_kw: 0.0
+  capacity_max_kw: 800.0
+
+battery:
+  capacity_min_kwh: 0.0
+  capacity_max_kwh: 1600.0
+  power_min_kw: 0.0
+  power_max_kw: 800.0
+  charge_efficiency: 0.95
+  discharge_efficiency: 0.95
+  soc_min_fraction: 0.1
+  soc_max_fraction: 0.9
+  initial_soc_fraction: 0.5
+  terminal_soc_tolerance_kwh: 1.0
+
+charger:
+  num_min: 1
+  num_max: 40
+  power_per_unit_kw: 60.0
+
+grid:
+  export_price_fraction: 0.35
+
+optimizer:
+  random_seed: 42
+  maxiter: 30
+  popsize: 8
+  polish: true
