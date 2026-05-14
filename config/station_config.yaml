@@ -1,0 +1,14 @@
+#站点配置文件，默认读取：config/station_config.yaml
+
+station_id: demo_existing_station
+existing_charger_num: 8
+charger_power_kw: 60.0
+gun_num: 16
+transformer_capacity_kw: 600.0
+existing_pv_capacity_kw: 500.0
+existing_battery_capacity_kwh: 800.0
+existing_battery_power_kw: 250.0
+battery_soc_min: 0.10
+battery_soc_max: 0.90
+battery_eta_charge: 0.95
+battery_eta_discharge: 0.95

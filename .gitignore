@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+pytest-cache-files-*/
+
+results/figures/*.png
+results/outputs/*.csv
+results/tables/*.csv
+results/reports/*.md
+data/processed/*.csv
+data/raw/charging_orders.csv
+config/
+data/

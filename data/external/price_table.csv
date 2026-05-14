@@ -1,0 +1,4 @@
+period_type,buy_price,sell_price,service_price
+peak,0.83,0.83,1.80
+flat,0.62,0.62,1.40
+valley,0.25,0.25,0.90
