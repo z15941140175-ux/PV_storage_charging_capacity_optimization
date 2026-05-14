@@ -1,0 +1,10 @@
+#以下配置项为成本参数，单位为元，默认读取：config/cost_params.yaml
+
+charger_capex_per_unit: 25000.0  # 充电桩的CAPEX,CAPEX是指资本性支出，表示购买和安装充电桩所需的成本
+pv_capex_per_kw: 3500.0  # 光伏系统的CAPEX
+battery_capex_per_kwh: 1200.0  # 电池系统的CAPEX，单位为每千瓦时
+battery_capex_per_kw: 500.0 # 电池系统的CAPEX，单位为每千瓦
+grid_expansion_cost_per_kw: 900.0 # 电网扩展的CAPEX
+operation_maintenance_cost: 1200.0  # 运营维护成本，单位为每年
+discount_rate: 0.08  # 折现率
+project_lifetime_year: 15  # 项目lifetime，单位为年

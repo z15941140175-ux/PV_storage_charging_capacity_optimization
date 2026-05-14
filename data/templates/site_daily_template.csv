@@ -1,0 +1,2 @@
+date,station_id,pv_generation_kwh,grid_import_kwh,grid_export_kwh,battery_charge_kwh,battery_discharge_kwh,max_transformer_load_kw,outage_minutes
+2026-01-01,demo_existing_station,1800,950,120,420,380,510,0

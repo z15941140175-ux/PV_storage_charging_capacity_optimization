@@ -1,0 +1,70 @@
+time:
+  # Supported values: 15min or 1h. Use 15min when order timestamps are reliable.
+  resolution: 15min
+  timezone: Asia/Shanghai
+
+#以下是配置文件，包含了现有充电站评估的参数设置
+station:
+  station_id: demo_existing_station
+  pv_capacity_kw: 500.0
+  battery_capacity_kwh: 800.0
+  battery_power_kw: 250.0
+  charger_num: 8
+  charger_power_per_unit_kw: 60.0
+  grid_connection_capacity_kw: 600.0
+
+#以下是评估参数设置
+assessment:
+  lookback_days_min: 30
+  peak_load_rate_warning: 0.80
+  peak_load_rate_critical: 0.90
+  charger_utilization_warning: 0.35
+  charger_utilization_critical: 0.50
+  unmet_load_risk_warning: 0.02
+  unmet_load_risk_critical: 0.05
+  pv_consumption_warning: 0.75
+
+#以下是预测参数设置
+forecast:
+  horizon_months: 36
+  frequency: M
+  methods:
+    - linear_trend
+    - rolling_growth
+  rolling_window_days: 30
+
+#以下是扩展参数设置
+expansion:
+  trigger_consecutive_months: 2
+  candidate_years:
+    - 2026
+    - 2027
+    - 2028
+  schemes:
+    charger_only:
+      add_charger_num: [2, 4, 6]
+    charger_battery:
+      add_charger_num: [2, 4, 6]
+      add_battery_capacity_kwh: [200, 400, 800]
+      add_battery_power_kw: [100, 200, 300]
+    pv_battery:
+      add_pv_capacity_kw: [100, 200, 400]
+      add_battery_capacity_kwh: [200, 400, 800]
+      add_battery_power_kw: [100, 200, 300]
+    integrated:
+      add_pv_capacity_kw: [100, 200, 400]
+      add_battery_capacity_kwh: [200, 400, 800]
+      add_battery_power_kw: [100, 200, 300]
+      add_charger_num: [2, 4, 6]
+
+#以下是成本参数设置
+economics:
+  discount_rate: 0.08
+  project_lifetime_years: 15
+  pv_cost_per_kw: 3500.0
+  battery_energy_cost_per_kwh: 1200.0
+  battery_power_cost_per_kw: 500.0
+  charger_cost_per_unit: 25000.0
+  fixed_om_fraction: 0.02
+  unmet_load_penalty_per_kwh: 100.0
+  demand_charge_yuan_per_kw_month: 0.0
